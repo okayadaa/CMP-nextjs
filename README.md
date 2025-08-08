@@ -1,5 +1,13 @@
-## Next.js App Router Course - Starter
+## Next.js App Router Course - Pixie Dust LLC Dashboard
 
-This is the starter template for the Next.js App Router Course. It contains the starting code for the dashboard application.
+Pixie Dust LLC is a growing chain of flower shops specializing in fresh blooms and unique floral arrangements. We manage multiple locations and oversee the distribution of high-quality flowers to ensure every shop delivers exceptional service and products to brighten any occasion
 
-For more information, see the [course curriculum](https://nextjs.org/learn) on the Next.js Website.
+Features
+- Next.js Framework: Utilized Next.js for its powerful features like server-side rendering (SSR), static site generation (SSG), and API routes.
+- Dynamic Routing: Implemented dynamic routes for pages like editing invoices (/dashboard/invoices/[id]/edit).
+- Server Actions: Leveraged Next.js server actions for secure and efficient server-side logic.
+- Form Validation: Used zod for validating user inputs, ensuring data integrity.
+- Authentication: Integrated authentication using next-auth with custom credential-based login.
+- Responsive Design: Designed with Tailwind CSS for a mobile-friendly and visually appealing UI
+
+
