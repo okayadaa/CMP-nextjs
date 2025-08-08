@@ -17,7 +17,7 @@ export default function Page() {
         <div className="relative w-0 h-0 border-l-[15px] border-r-[15px] border-b-[26px] border-l-transparent border-r-transparent border-b-pink-300"/>
           <p className={`text-xl text-gray-800 md:text-3xl md:leading-normal`}/>
             <p className={`${lusitana.className} text-xl text-gray-800 md:text-3xl md:leading-normal`}>
-            <strong>Welcome to Pixie Dust</strong> 
+            <strong>Welcome to Pixie Dust LLC</strong> <h5>Pixie Dust LLC is a small business specializing in managing a network of charming flower shops, offering fresh blooms and unique floral arrangements to brighten any occasion.</h5>
           </p>
           <Link
             href="/login"
